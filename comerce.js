@@ -1,6 +1,6 @@
 const configuracao = {
     //temas disponiveis: marrom, roxo, verde, azul e escuro
-    tema: "verde"
+    tema: "marrom"
 };
 
 //--------dados das categorias-----------
